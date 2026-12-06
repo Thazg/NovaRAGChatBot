@@ -2,5 +2,5 @@
 sentence-transformers==5.7.0
 transformers==5.10.1
 torch==2.15.0
-filelock==4.2.1
+filelock==4.3.0
 setuptools==84.1.0
